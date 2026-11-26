@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <!-- * ========================================================================== -->
   <!-- * 1. META TAGS & DOCUMENT CONFIGURATION -->
   <!-- * ========================================================================== -->
   <meta charset="UTF-8">
-  <title>Diego Serna · </title>
+  <title>Diego Serna</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- * ========================================================================== -->
@@ -27,14 +27,15 @@
     }
   </style>
 </head>
-<body>
+<body class="home-page">
+  <canvas class="geometry-field" aria-hidden="true"></canvas>
   <!-- * ========================================================================== -->
   <!-- * 4. HEADER & TOP NAVIGATION -->
   <!-- * ========================================================================== -->
   <header class="top-bar">
     <div class="left">
       <a href="index.html" class="brand-link" aria-label="Go to home">
-        <span class="brand"><strong>DS</strong> &middot; - </span>
+        <span class="brand"><strong>DS</strong></span>
       </a>
     </div>
     <nav class="right">
@@ -46,15 +47,17 @@
   <!-- * ========================================================================== -->
   <!-- * 5. MAIN CONTENT -->
   <!-- * ========================================================================== -->
-  <main>
-    <h1 class="centered">Diego Serna</h1>
+  <main class="home-main">
+    <div class="home-title">
+      <p class="home-kicker">Architecture · Computation · Design</p>
+      <h1 class="centered">Diego Serna</h1>
+      <p class="home-prompt">Move to draw</p>
+    </div>
   </main>
 
   <!-- * ========================================================================== -->
-  <!-- * 6. FOOTER & CONTACT INFORMATION -->
+  <!-- * 6. INTERACTIVE BACKGROUND SCRIPT -->
   <!-- * ========================================================================== -->
-  <footer>
-    <span class="email">dserna@andrew.cmu.edu dserna diegocsecor@gmail.com  </span>
-  </footer>
+  <script src="assets/geometric-home.js"></script>
 </body>
 </html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hybrid Bodies — Diego Serna</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../assets/coding-project.css">
+  <link rel="stylesheet" href="../assets/hybrid-bodies.css">
+  <script src="../assets/project-media-zoom.js" defer></script>
+</head>
+<body>
+  <header class="top-bar">
+    <a class="brand" href="../index.html"><strong>DS</strong></a>
+    <nav class="right"><a href="../info.html">Information</a><a href="../work.html">Work</a></nav>
+  </header>
+  <main class="coding-layout">
+    <article class="coding-copy">
+      <p class="coding-meta">ASSIGNMENT 6 · PART 2</p>
+      <h1>Hybrid Bodies</h1>
+      <div class="hybrid-project-info">
+        <p><strong>Course//</strong> Inquiry into Computational Design · 48-727</p>
+        <p><strong>Semester//</strong> Fall 2026</p>
+        <p><strong>Team//</strong> Libby, Tong, Diego Serna</p>
+        <p><strong>Tools//</strong> MediaPipe, Blender, Python, Geometry Nodes</p>
+      </div>
+
+      <p class="hybrid-description-label">PROJECT DESCRIPTION</p>
+      <div class="hybrid-description">
+        <p>The project records live hand and body movement through a webcam. The primary gesture reenacts the manipulation and resolution of a Rubik's Cube through coordinated rotations, finger articulation and exchanges between both hands. MediaPipe identifies these landmarks in real time, allowing the gesture to enter Blender as spatial data rather than as a conventional video image.</p>
+        <p>Custom Python scripts translate detected landmarks into animated Blender objects. Body capture records 33 pose points, while hand capture follows 21 landmarks per hand and stores timestamped fingertip paths. A movement threshold and temporal smoothing reduce jitter while preserving the character of each gesture.</p>
+        <p>The recorded paths become editable line geometry. Geometry Nodes converts them into tubes, ribbons, squares, stars or custom profiles. Controls for finger visibility, width, age and backward movement transform a short physical action into a layered spatial body that can be replayed, reshaped and rendered independently of the performer.</p>
+      </div>
+    </article>
+
+    <section class="coding-media hybrid-media">
+      <figure class="coding-hero-media"><a href="../Images/inquiry-cd/hybrid-bodies/hybrid-body-render-crop.jpg" target="_blank"><img src="../Images/inquiry-cd/hybrid-bodies/hybrid-body-render-crop.jpg" alt="Layered colored trajectories forming the final hybrid body"></a><figcaption>Hybrid body · gesture and computational trajectories merged</figcaption></figure>
+
+      <div class="coding-media-grid hybrid-capture-grid">
+        <figure><img src="../Images/inquiry-cd/hybrid-bodies/01-mediapipe-recording.gif" alt="MediaPipe tracking hand movement live inside Blender" loading="lazy"><figcaption>Recording movement · MediaPipe landmarks and live geometry</figcaption></figure>
+        <figure><img src="../Images/inquiry-cd/hybrid-bodies/05-rubiks-cube-gesture.gif?v=3" alt="Rubik's Cube solving gesture shown beside its evolving three-dimensional MediaPipe geometry" loading="lazy"><figcaption>Rubik's Cube gesture · camera input and evolving 3D trajectories</figcaption></figure>
+      </div>
+
+      <div class="coding-media-grid">
+        <figure><img src="../Images/inquiry-cd/hybrid-bodies/04-hand-trajectories.gif" alt="Colored hand trajectories growing through time" loading="lazy"><figcaption>Gesture accumulation · timestamped fingertip paths</figcaption></figure>
+        <figure><img src="../Images/inquiry-cd/hybrid-bodies/02-multiview-playback.gif" alt="Three synchronized views of the recorded hybrid body" loading="lazy"><figcaption>Multiview playback · front, side and perspective readings</figcaption></figure>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

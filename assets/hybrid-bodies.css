@@ -1,0 +1,56 @@
+.hybrid-media a {
+  display: block;
+  cursor: zoom-in;
+}
+
+.hybrid-project-info {
+  margin: 0 0 30px;
+  color: #6b7072;
+}
+
+.hybrid-project-info p {
+  margin: 0 0 2px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.hybrid-project-info strong {
+  color: #4f5355;
+  font-weight: 600;
+}
+
+.hybrid-description-label {
+  margin: 0 0 10px !important;
+  color: #777;
+  font-size: 10px !important;
+  font-weight: 400;
+  letter-spacing: .08em;
+}
+
+.hybrid-description p {
+  margin: 0 0 14px;
+}
+
+.hybrid-media .coding-media-grid img {
+  object-fit: cover;
+  background: transparent;
+}
+
+.hybrid-capture-grid img {
+  height: clamp(360px, 42vw, 640px);
+}
+
+.hybrid-media > figure:not(.coding-hero-media) > img,
+.hybrid-media > figure:not(.coding-hero-media) > a > img {
+  width: 100%;
+  height: clamp(360px, 42vw, 640px);
+  object-fit: cover;
+  background: transparent;
+}
+
+@media (max-width: 900px) {
+  .hybrid-capture-grid img {
+    height: auto;
+    max-height: none;
+  }
+}

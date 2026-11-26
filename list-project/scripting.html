@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scripting and Parametric Design — Diego Serna</title>
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    body { background:white; } a { color:inherit; text-decoration:none; }
+    main { display:block; width:min(1100px, calc(100% - 40px)); margin:80px auto; }
+    h1 { font-size:clamp(26px,4vw,46px); font-weight:400; color:#303536; }
+    h2 { font-size:22px; font-weight:400; color:#303536; }
+    p { max-width:660px; font-size:14px; line-height:1.8; }
+    .meta { font-size:11px; letter-spacing:.06em; }
+    section { margin-top:90px; } img { display:block; width:100%; height:auto; margin-top:30px; }
+    .contents { display:flex; flex-wrap:wrap; gap:24px; margin-top:30px; font-size:12px; }
+    a:hover { text-decoration:underline; } section { scroll-margin-top:30px; }
+  </style>
+<script src="../assets/project-media-zoom.js" defer></script></head>
+<body>
+  <header class="top-bar"><a href="../index.html" class="brand"><strong>DS</strong></a><nav class="right"><a href="../info.html">Information</a><a href="../work.html">Work</a></nav></header>
+  <main>
+    <p class="meta">COMPUTATIONAL DESIGN · FALL 2026 · 48-724</p>
+    <h1>Scripting and Parametric Design</h1>
+    <p>A collection of coursework exploring how rules and parameters generate geometry. Across these assignments, Python and Grasshopper turn repeated drawing operations, surface relationships and agent behaviors into adjustable design systems.</p>
+    <nav class="contents" aria-label="Assignments"><a href="#a1">Assignment 1</a><a href="#a22">Assignment 2.2</a><a href="#a3">Assignment 3</a><a href="#a4">Assignment 4</a><a href="#a5">Assignment 5</a></nav>
+    <section id="a1"><p class="meta">SCRIPTING · ASSIGNMENT 1 · PYTHON / RHINO</p><h2>A field of circles</h2><p>A grid becomes a drawing of overlapping circles, lines and partial arcs. Three circles are generated at each point, with random radii and rotations. Distance to randomly placed attractors controls their scale and color.</p><p>The code automates drawing, intersecting and trimming thousands of elements. A shifted chord splits each circle and one segment is removed at random, creating variation within a consistent geometric rule.</p><img src="../Images/scripting/a1.png" alt="Assignment 1: field of overlapping circular geometries" loading="lazy"></section>
+    <section id="a22"><p class="meta">SCRIPTING · ASSIGNMENT 2.2 · GRASSHOPPER / RHINO</p><h2>Working with surface relationships</h2><p>This definition links geometry to a reference surface. It finds closest points, evaluates local surface directions and normals, and uses vectors to move elements. Lines, circles, pipes and spheres form part of the construction.</p><p>The parametric workflow makes these relationships adjustable: changing a surface or a vector amplitude updates the connected geometry instead of requiring each element to be positioned manually.</p><img src="../Images/scripting/a22.png" alt="Assignment 2.2 submission" loading="lazy"></section>
+    <section id="a3"><p class="meta">SCRIPTING · ASSIGNMENT 3 · GRASSHOPPER / RHINO</p><h2>Surface Flow</h2><p>A surface-based exploration using a UV grid of sample points and curves projected onto geometry. The definition rebuilds surfaces and curves, removes coincident points and includes scripted components. The assignment folder also contains a GPX route and three-dimensional DXF files for Paramillo del Quindío.</p><p>The visible workflow brings curve and surface data into a shared geometric framework, allowing sampling density and reconstruction parameters to be changed together. The exported image records one result of that exploration.</p><img src="../Images/scripting/a3.png" alt="Surface Flow assignment output" loading="lazy"></section>
+    <section id="a4"><p class="meta">SCRIPTING · ASSIGNMENT 4 · PYTHON / RHINO</p><h2>Recursive surface subdivision</h2><p>A selected surface is divided into UV patches, then repeatedly subdivided into triangles. New vertices alternate above and below each face along its normal, producing a folded relief. The displacement becomes smaller at each recursion level.</p><p>The code controls the starting divisions, recursion depth and offset distance. It also maps panel area to color, making differences in the generated geometry visible without manually measuring or coloring every face.</p><img src="../Images/scripting/a4.png" alt="Recursive subdivision study in Rhino" loading="lazy"></section>
+    <section id="a5"><p class="meta">SCRIPTING · ASSIGNMENT 5 · PYTHON / RHINO</p><h2>From bicycle to agent-generated structure</h2><p>Five configurations explore agents gathering around a selected bicycle, placing components and then moving away to leave filaments. Separation, alignment and cohesion are combined with attraction to the bicycle. Additional configurations introduce trail following, rotation and directional wind.</p><p>The script builds plates, bars and cells, records trajectories and produces the five studies side by side. Adjustable behaviors make it possible to compare different transformations of the same starting object. A summary table records component and filament counts for each run.</p><p class="meta">Trail-following and spin behaviors reference IAAC's Stigmergic Systems, as credited in the assignment script.</p><img src="../Images/scripting/a5.png" alt="Assignment 5: five bicycle and agent configurations" loading="lazy"></section>
+  </main>
+</body>
+</html>

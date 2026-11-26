@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Assignment 1 computational process</title>
+  <desc id="desc">A diagram showing a grid transformed by attractor distances, randomized circles, and trimmed chords.</desc>
+  <rect width="1600" height="900" fill="#f7f7f4"/>
+  <g fill="none" stroke="#151515" stroke-width="2">
+    <rect x="70" y="140" width="380" height="560"/>
+    <rect x="610" y="140" width="380" height="560"/>
+    <rect x="1150" y="140" width="380" height="560"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#151515">
+    <text x="70" y="95" font-size="30">01 / GRID + ATTRACTORS</text>
+    <text x="610" y="95" font-size="30">02 / DISTANCE FIELD</text>
+    <text x="1150" y="95" font-size="30">03 / TRIMMED CIRCLES</text>
+  </g>
+  <g fill="#1118d8">
+    <circle cx="140" cy="220" r="8"/><circle cx="240" cy="340" r="8"/><circle cx="360" cy="590" r="8"/>
+  </g>
+  <g stroke="#bdbdb8" stroke-width="1">
+    <path d="M108 170v480M146 170v480M184 170v480M222 170v480M260 170v480M298 170v480M336 170v480M374 170v480M412 170v480"/>
+    <path d="M100 190h320M100 240h320M100 290h320M100 340h320M100 390h320M100 440h320M100 490h320M100 540h320M100 590h320M100 640h320"/>
+  </g>
+  <g fill="none" stroke="#ff5a2a" stroke-width="3" opacity=".9">
+    <circle cx="680" cy="220" r="12"/><circle cx="760" cy="250" r="22"/><circle cx="850" cy="215" r="38"/><circle cx="915" cy="310" r="58"/>
+    <circle cx="695" cy="410" r="46"/><circle cx="810" cy="430" r="18"/><circle cx="905" cy="510" r="72"/><circle cx="720" cy="590" r="28"/>
+  </g>
+  <g fill="none" stroke="#1118d8" stroke-width="3">
+    <path d="M1205 220a35 35 0 1 0 54 30M1190 229l84 42"/>
+    <path d="M1340 190a62 62 0 1 0 78 80M1328 225l104 70"/>
+    <path d="M1220 410a78 78 0 1 0 108 64M1205 443l136 86"/>
+    <path d="M1400 470a42 42 0 1 0 53 48M1390 496l72 52"/>
+    <path d="M1320 610a27 27 0 1 0 36 22M1314 620l49 34"/>
+  </g>
+  <g stroke="#151515" stroke-width="2"><path d="M480 420h95"/><path d="m555 405 20 15-20 15"/><path d="M1020 420h95"/><path d="m1095 405 20 15-20 15"/></g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#555">
+    <text x="70" y="765">50 × 50 points establish the field.</text>
+    <text x="610" y="765">Distance controls radius and density.</text>
+    <text x="1150" y="765">Random chords create local variation.</text>
+  </g>
+</svg>
