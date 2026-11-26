@@ -1,13 +1,21 @@
 (() => {
   const categories = {
-    '01': ['architecture', 'computation'], '02': ['ai'],
-    '03': ['architecture', 'computation'], '04': ['architecture', 'computation'],
-    '05': ['architecture'], '06': ['architecture', 'computation'],
-    '07': ['architecture'], '08': ['computation'],
-    '09': ['architecture', 'computation'], '10': ['architecture'],
-    '11': ['computation'], '12': ['architecture'],
-    '13': ['architecture'], '14': ['architecture'], '15': ['architecture'],
-    '16': ['computation'],
+    'shade-structures': ['architecture', 'computation'],
+    'ai-personal-research': ['ai'],
+    'urban-analysis': ['architecture', 'computation'],
+    'tusa-bamboo-roof': ['architecture', 'computation'],
+    'rec-residence': ['architecture'],
+    're-existence': ['architecture', 'computation'],
+    'roof-uv': ['architecture'],
+    'tfstairs': ['computation'],
+    'surface-restaurant': ['architecture', 'computation'],
+    'tt-house': ['architecture'],
+    'parametric-ramp': ['computation'],
+    'd-house': ['architecture'],
+    'tree-of-liberty': ['architecture'],
+    'desk': ['architecture'],
+    'ensamble': ['architecture'],
+    'parametric-nest': ['computation'],
   };
   const buttons = [...document.querySelectorAll('[data-filter]')];
   const items = [...document.querySelectorAll('.work-item')];
@@ -30,9 +38,9 @@
     button.classList.add('is-computing');
   });
   const priority = [
-    'list-project/01.html',
-    'list-project/02.html',
-    'list-project/03.html',
+    'list-project/shade-structures.html',
+    'list-project/ai-personal-research.html',
+    'list-project/urban-analysis.html',
     'list-project/scripting-a3.html',
     'list-project/scripting-midterm.html',
     'list-project/coding-air-draw.html',
@@ -44,13 +52,13 @@
     'list-project/scripting-a5.html',
     'list-project/coding-thesis-orbit.html',
     'list-project/coding-vanishing-point.html',
-    'list-project/04.html', 'list-project/05.html', 'list-project/06.html',
-    'list-project/07.html', 'list-project/08.html', 'list-project/09.html',
-    'list-project/10.html',
+    'list-project/tusa-bamboo-roof.html', 'list-project/rec-residence.html', 'list-project/re-existence.html',
+    'list-project/roof-uv.html', 'list-project/tfstairs.html', 'list-project/surface-restaurant.html',
+    'list-project/tt-house.html',
     'list-project/coding-spotify.html',
-    'list-project/11.html', 'list-project/12.html',
-    'list-project/13.html', 'list-project/14.html', 'list-project/15.html',
-    'list-project/16.html',
+    'list-project/parametric-ramp.html', 'list-project/d-house.html',
+    'list-project/tree-of-liberty.html', 'list-project/desk.html', 'list-project/ensamble.html',
+    'list-project/parametric-nest.html',
   ];
   const order = new Map(priority.map((href, index) => [href, index]));
   items.sort((a, b) => {
@@ -74,7 +82,7 @@
     let count = 0;
     items.forEach(item => {
       item.classList.remove('filter-enter');
-      const id = item.querySelector('a').getAttribute('href').match(/(\d+)\.html/)?.[1];
+      const id = item.querySelector('a').getAttribute('href').match(/([^/]+)\.html$/)?.[1];
       const tags = item.dataset.categories?.split(' ') || categories[id] || [];
       item.hidden = filter !== 'all' && !tags.includes(filter);
       if (!item.hidden) {

@@ -5,7 +5,7 @@
   <!-- * 1. META TAGS & DOCUMENT CONFIGURATION -->
   <!-- * ========================================================================== -->
   <meta charset="utf-8">
-  <title>Project 13 — diegoSecor</title>
+  <title>Project 08 — diegoSecor</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="../Images/favicon.ico">
   <!-- * ========================================================================== -->
@@ -29,6 +29,7 @@
     .images-sidebar img { width: 100%; height: auto; display: block; cursor: pointer; transition: opacity 0.2s; }
     .images-sidebar img:hover { opacity: 0.9; }
     .images-sidebar img.medium { width: 60%; align-self: center; }
+    .images-sidebar img.xsmall { width: 25%; align-self: center; }
     .lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(240,240,240,0.95); z-index: 9999; align-items: center; justify-content: center; cursor: pointer; }
     .lightbox.active { display: flex; }
     .lightbox img { max-width: 90%; max-height: 90%; object-fit: contain; cursor: default; }
@@ -47,11 +48,15 @@
     .project-menu li:hover { color: #333; }
     .project-menu .year { font-style: italic; color: #a0a0a0; margin-left: auto; padding-left: 8px; flex-shrink: 0; }
     .image-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 0; }
+    .image-row.three { grid-template-columns: repeat(3, 1fr); }
+    .image-row img { width: 100%; }
     @media (max-width: 900px) {
       body { grid-template-columns: 1fr; display: block; }
       main { position: relative; width: 100%; max-width: 100%; height: auto; padding: 55px 0.75rem 2rem 0.75rem; }
       .images-sidebar { grid-column: 1; padding: 2rem 0.75rem 4rem 0.75rem; gap: 2rem; }
       .images-sidebar img.medium { width: 100%; }
+      .images-sidebar img.xsmall { width: 100%; }
+      .image-row { grid-template-columns: 1fr !important; gap: 2rem !important; }
     }
     @media (max-width: 640px) {
       .menu-overlay { display:none; position:fixed; left:0; right:0; top:55px; bottom:0; background:rgba(0,0,0,0.45); z-index:900; }
@@ -78,61 +83,71 @@
   <!-- * ========================================================================== -->
   <div class="project-menu" id="project-menu">
     <ul>
-      <li><a href="01.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[01] Shade Structures System For Public Space <span class="year">2022</span></a></li>
-      <li><a href="02.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[02] AI Personal Research <span class="year">2025</span></a></li>
-      <li><a href="03.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[03] Urban Analysis <span class="year">2026</span></a></li>
-      <li><a href="04.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[04] Tusa Bamboo Roof <span class="year">2024</span></a></li>
-      <li><a href="05.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[05] REC Residence <span class="year">2024</span></a></li>
-      <li><a href="06.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[06] Re-existence and digital virtual re-habitation <span class="year">2022</span></a></li>
-      <li><a href="07.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[07] Roof / UV <span class="year">2023</span></a></li>
-      <li><a href="08.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[08] Tfstairs <span class="year">2026</span></a></li>
-      <li><a href="09.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[09] Surface Restaurant <span class="year">2023</span></a></li>
-      <li><a href="10.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[10] TT House <span class="year">2021</span></a></li>
-      <li><a href="11.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[11] Parametric ramp <span class="year">2021</span></a></li>
-      <li><a href="12.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[12] D House <span class="year">2021</span></a></li>
-      <li><a href="13.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[13] Tree of Liberty <span class="year">2020</span></a></li>
-      <li><a href="14.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[14] Desk <span class="year">2020</span></a></li>
-      <li><a href="15.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[15] Ensamble <span class="year">2019</span></a></li>
-      <li><a href="16.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[16] Parametric Nest <span class="year">2023</span></a></li>
+      <li><a href="shade-structures.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[01] Shade Structures System For Public Space <span class="year">2022</span></a></li>
+      <li><a href="ai-personal-research.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[02] AI Personal Research <span class="year">2025</span></a></li>
+      <li><a href="urban-analysis.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[03] Urban Analysis <span class="year">2026</span></a></li>
+      <li><a href="tusa-bamboo-roof.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[04] Tusa Bamboo Roof <span class="year">2024</span></a></li>
+      <li><a href="rec-residence.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[05] REC Residence <span class="year">2024</span></a></li>
+      <li><a href="re-existence.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[06] Re-existence and digital virtual re-habitation <span class="year">2022</span></a></li>
+      <li><a href="roof-uv.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[07] Roof / UV <span class="year">2023</span></a></li>
+      <li><a href="tfstairs.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[08] Tfstairs <span class="year">2026</span></a></li>
+      <li><a href="surface-restaurant.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[09] Surface Restaurant <span class="year">2023</span></a></li>
+      <li><a href="tt-house.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[10] TT House <span class="year">2021</span></a></li>
+      <li><a href="parametric-ramp.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[11] Parametric ramp <span class="year">2021</span></a></li>
+      <li><a href="d-house.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[12] D House <span class="year">2021</span></a></li>
+      <li><a href="tree-of-liberty.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[13] Tree of Liberty <span class="year">2020</span></a></li>
+      <li><a href="desk.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[14] Desk <span class="year">2020</span></a></li>
+      <li><a href="ensamble.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[15] Ensamble <span class="year">2019</span></a></li>
+      <li><a href="parametric-nest.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[16] Parametric Nest <span class="year">2023</span></a></li>
     </ul>
   </div>
   <!-- * ========================================================================== -->
   <!-- * 6. MAIN CONTENT PANEL (LEFT SIDEBAR - TEXT & PROJECT INFORMATION) -->
   <!-- * ========================================================================== -->
   <main>
-    <div class="project-number">[13]</div>
-    <h1>TREE OF LIBERTY</h1>
-    <div class="project-meta">Architectural Competition</div>
+    <div class="project-number">[080]</div>
+    <h1>Tfstairs</h1>
     <div class="project-info">
-  <p><strong>Year//</strong> 2020</p>
-  <p><strong>Type//</strong> Architectural Competition</p>
-  <p><strong>Role//</strong> Design and 3D Modeling</p>
-  <p><strong>Visualization:</strong> @armyone.co<br>
-  Alejandro Cortés, Carolina Galindo, Gustavo Correa.</p>
-  <p><strong>Team:</strong><br>
-  Paulo Escruceria, Fredy Pantoja, Luisa Arango, Laura Nuñez, Luisa Aponte, Alex Espinosa, Sebastián Gonzales, Karen Rojas, Victor Barrero, Avril Figueroa, Diego C. Serna, Julian Cuervo, Army One, Mathew Burbano, Germán López, Linda Salazar, Juan Uribe, Andrés Silva, Ana Maria Hernández, Katherine Muñoz.</p>
+      <p><strong>Year//</strong> 2026</p>
+      <p><strong>Type//</strong> Design, point cloud management, Rhino and Revit</p>
+      <p><strong>Location//</strong> FL USA</p>
     </div>
     <div class="project-description">
-      <p>The Tree of Liberty is a memorial to Colombian independence that, through the Arrayán—one of its historical symbols—articulates and creates necessary spaces to meet the demands of urban transformations brought by Bogotá's metro system at the intersection of Avenida Caracas and Avenida Chile.</p>
-      <p>The project responds to the large scale of Metro Station No. 16 by proposing a public plaza as a civic space. The architectural program of the interpretation center is conceived beneath the plaza, freeing up space complementary to the station and public facilities. The design materializes symbolically as a "Patio" highlighted by the "Teatrino," framing the architectural void as a new monument honoring peace, liberty, memory, and environmental consciousness.</p>
-      <p>My role in this project was focused on design development and 3D modeling, contributing to the visualization and spatial articulation of the memorial.</p>
+      <p>Over the course of these projects, I led the digital modeling and technical execution for more than 30 custom, high-end staircases installed in luxury mansions across Florida. Working in the ultra-luxury residential sector required absolute precision, seamlessly translating complex architectural designs into buildable, fabrication-ready models. The project scope covered a wide range of structural types, from complex organic sweeps to minimalist structural steel frameworks, ensuring that every design met strict site constraints while preserving its architectural intent.</p>
+      <p>To model the curved and organic staircases, I developed a Scan-to-BIM workflow using Rhinoceros directly integrated with point cloud data from 3D laser scans. Working with raw point clouds presented significant challenges, such as filtering out construction site noise and reconciling the discrepancies between ideal architectural drawings and uneven, real-world site dimensions. Using Rhino's advanced NURBS modeling, I extracted precise spatial references from the point clouds, allowing me to generate smooth, continuous double-curved surfaces and custom tread geometries that fitted the actual physical space with millimeter accuracy.</p>
+      <p>For the Mono Beam and Cantilever staircases, I utilized Autodesk Revit to develop parametric structural systems and detailed connection assemblies. Working over the point cloud data inside Revit allowed me to map hidden steel supports, wall embeds, and cantilevered anchor plates against real-world framing tolerances, eliminating costly site adjustments during installation. Beyond the structural BIM model, I coordinated the final material finishes, glass balustrades, and lighting details to produce high-resolution renderings that communicated the design vision clearly to both fabrication teams and luxury clients.</p>
     </div>
   </main>
   <!-- * ========================================================================== -->
   <!-- * 7. IMAGES SIDEBAR (RIGHT PANEL) -->
   <!-- * ========================================================================== -->
   <div class="images-sidebar">
-    <img src="../Images/p13/13-01.webp" alt="Project Image" class="medium">
-    <img src="../Images/p13/13-02.webp" alt="Project Image" class="medium">
-    <img src="../Images/p13/13-03.webp" alt="Project Image" class="full">
-    <img src="../Images/p13/13-04.webp" alt="Project Image" class="medium">
-    <img src="../Images/p13/13-05.webp" alt="Project Image" class="full">
-    <img src="../Images/p13/13-06.webp" alt="Project Image" class="medium">
-    <img src="../Images/p13/13-07.webp" alt="Project Image" class="full">
-    <img src="../Images/p13/13-08.webp" alt="Project Image" class="medium">
-    <img src="../Images/p13/13-09.webp" alt="Project Image" class="medium">
-    <img src="../Images/p13/13-10.webp" alt="Project Image" class="medium">
-    <img src="../Images/p13/13-11.webp" alt="Project Image" class="full">
+    <div class="image-row three">
+      <img src="../Images/p8/08-01.webp" alt="Project Image">
+      <img src="../Images/p8/08-02.webp" alt="Project Image">
+      <img src="../Images/p8/08-03.webp" alt="Project Image">
+    </div>
+    <div class="image-row">
+      <img src="../Images/p8/08-04.webp" alt="Project Image">
+      <img src="../Images/p8/08-05.webp" alt="Project Image">
+    </div>
+    <div class="image-row">
+      <img src="../Images/p8/08-06.webp" alt="Project Image">
+      <img src="../Images/p8/08-07.webp" alt="Project Image">
+    </div>
+    <div class="image-row">
+      <img src="../Images/p8/08-08.webp" alt="Project Image">
+      <img src="../Images/p8/08-09.webp" alt="Project Image">
+    </div>
+    <div class="image-row three">
+      <img src="../Images/p8/08-10.webp" alt="Project Image">
+      <img src="../Images/p8/08-11.webp" alt="Project Image">
+      <img src="../Images/p8/08-12.webp" alt="Project Image">
+    </div>
+    <div class="image-row">
+      <img src="../Images/p8/08-13.webp" alt="Project Image">
+      <img src="../Images/p8/08-14.webp" alt="Project Image">
+    </div>
   </div>
   <!-- * ========================================================================== -->
   <!-- * 8. LIGHTBOX MODAL CONTAINER -->

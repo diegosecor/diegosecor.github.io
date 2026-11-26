@@ -1,7 +1,7 @@
 """
 Optimiza imágenes en Images/p16/
 Genera archivos WebP con nombres p16-01.webp, p16-02.webp, ...
-Actualiza list-project/16.html para apuntar a las nuevas versiones .webp
+Actualiza list-project/parametric-nest.html para apuntar a las nuevas versiones .webp
 Uso: python optimize_p16.py
 """
 from PIL import Image
@@ -12,7 +12,7 @@ SRC_DIR = os.path.join('Images', 'p16')
 OUT_PREFIX = 'p16-'
 MAX_WIDTH = 1920
 QUALITY = 85
-HTML_FILE = os.path.join('list-project', '16.html')
+HTML_FILE = os.path.join('list-project', 'parametric-nest.html')
 
 def get_file_size_mb(path):
     return os.path.getsize(path) / (1024*1024)

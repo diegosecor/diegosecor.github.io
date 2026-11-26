@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Rename all files in Images/p16 to p16-01.ext, p16-02.ext, ...
-Also updates list-project/16.html replacing occurrences of the original filenames
+Also updates list-project/parametric-nest.html replacing occurrences of the original filenames
 (and their URL-encoded variants) with the new names.
 
 Run from the repository root with: python .\python\rename_p16.py
@@ -14,7 +14,7 @@ import urllib.parse
 
 repo_root = Path(__file__).resolve().parent.parent
 p16_dir = repo_root / 'Images' / 'p16'
-html_file = repo_root / 'list-project' / '16.html'
+html_file = repo_root / 'list-project' / 'parametric-nest.html'
 
 if not p16_dir.exists():
     print(f"Directory not found: {p16_dir}")
