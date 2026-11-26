@@ -1,5 +1,5 @@
 """
-Optimiza y renombra imágenes en Images/p3.1/
+Optimiza y renombra imágenes en Images/urban-analysis/
 
 Genera archivos WebP con nombres p3.1-01.webp, p3.1-02.webp, ...
 Mantiene los originales por seguridad.
@@ -9,7 +9,7 @@ Uso: python optimize_p15.py
 from PIL import Image
 import os
 
-SRC_DIR = os.path.join('Images', 'p3.1')
+SRC_DIR = os.path.join('Images', 'urban-analysis')
 OUT_PREFIX = 'p3.1-'
 MAX_WIDTH = 1920
 QUALITY = 85

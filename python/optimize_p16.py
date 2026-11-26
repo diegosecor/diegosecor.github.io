@@ -1,5 +1,5 @@
 """
-Optimiza imágenes en Images/p16/
+Optimiza imágenes en Images/parametric-nest/
 Genera archivos WebP con nombres p16-01.webp, p16-02.webp, ...
 Actualiza list-project/parametric-nest.html para apuntar a las nuevas versiones .webp
 Uso: python optimize_p16.py
@@ -8,7 +8,7 @@ from PIL import Image
 import os
 import urllib.parse
 
-SRC_DIR = os.path.join('Images', 'p16')
+SRC_DIR = os.path.join('Images', 'parametric-nest')
 OUT_PREFIX = 'p16-'
 MAX_WIDTH = 1920
 QUALITY = 85

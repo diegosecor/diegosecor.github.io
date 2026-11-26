@@ -2,8 +2,8 @@ from PIL import Image
 import os
 
 # Ruta de las imágenes
-image_folder = "Images/p1"
-output_gif = "Images/p1/animation.gif"
+image_folder = "Images/shade-structures"
+output_gif = "Images/shade-structures/animation.gif"
 
 # Lista de imágenes en orden (a1 a a28)
 images = []

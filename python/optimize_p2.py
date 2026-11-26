@@ -2,7 +2,7 @@ from PIL import Image
 import os
 
 # Directorio de imágenes
-img_dir = r"c:\Users\diego\OneDrive\Documents\1AAA GITHUB WEB\diegosecor.github.io\Images\p2"
+img_dir = r"c:\Users\diego\OneDrive\Documents\1AAA GITHUB WEB\diegosecor.github.io\Images\ai-personal-research"
 
 # Lista de imágenes PNG a convertir
 png_images = [

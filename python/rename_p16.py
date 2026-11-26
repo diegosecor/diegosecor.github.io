@@ -13,7 +13,7 @@ from uuid import uuid4
 import urllib.parse
 
 repo_root = Path(__file__).resolve().parent.parent
-p16_dir = repo_root / 'Images' / 'p16'
+p16_dir = repo_root / 'Images' / 'parametric-nest'
 html_file = repo_root / 'list-project' / 'parametric-nest.html'
 
 if not p16_dir.exists():

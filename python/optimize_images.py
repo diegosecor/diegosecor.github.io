@@ -11,11 +11,11 @@ WEBP_QUALITY = 85  # Calidad WebP (80-90 es óptimo)
 
 # Lista de imágenes a optimizar
 images_to_optimize = [
-    (r"Images\p1\AA1.png", r"Images\p1\AA1.webp"),
-    (r"Images\p2\AA2.png", r"Images\p2\AA2.webp"),
-    (r"Images\p3\AA3.png", r"Images\p3\AA3.webp"),
-    (r"Images\p4\AA4.png", r"Images\p4\AA4.webp"),
-    (r"Images\p5\AA5.png", r"Images\p5\AA5.webp"),
+    (r"Images\shade-structures\AA1.png", r"Images\shade-structures\AA1.webp"),
+    (r"Images\ai-personal-research\AA2.png", r"Images\ai-personal-research\AA2.webp"),
+    (r"Images\urban-analysis\AA3.png", r"Images\urban-analysis\AA3.webp"),
+    (r"Images\tusa-bamboo-roof\AA4.png", r"Images\tusa-bamboo-roof\AA4.webp"),
+    (r"Images\rec-residence\AA5.png", r"Images\rec-residence\AA5.webp"),
 ]
 
 def get_file_size_mb(filepath):

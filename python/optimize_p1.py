@@ -2,7 +2,7 @@ from PIL import Image
 import os
 
 # Directorio de imágenes
-img_dir = r"c:\Users\diego\OneDrive\Documents\1AAA GITHUB WEB\diegosecor.github.io\Images\p1"
+img_dir = r"c:\Users\diego\OneDrive\Documents\1AAA GITHUB WEB\diegosecor.github.io\Images\shade-structures"
 
 # Lista de imágenes PNG usadas en 01.html
 png_images = [

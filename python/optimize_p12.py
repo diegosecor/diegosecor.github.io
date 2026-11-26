@@ -6,7 +6,7 @@ MAX_WIDTH = 1920
 WEBP_QUALITY = 85
 
 # Define the image folder
-image_folder = r"c:\Users\diego\OneDrive\Documents\1AAA GITHUB WEB\diegosecor.github.io\Images\p14"
+image_folder = r"c:\Users\diego\OneDrive\Documents\1AAA GITHUB WEB\diegosecor.github.io\Images\desk"
 
 # Get all image files
 image_files = [f for f in os.listdir(image_folder) if f.lower().endswith(('.jpg', '.jpeg', '.png'))]
