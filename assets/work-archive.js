@@ -7,6 +7,7 @@
     '09': ['architecture', 'computation'], '10': ['architecture'],
     '11': ['computation'], '12': ['architecture'],
     '13': ['architecture'], '14': ['architecture'], '15': ['architecture'],
+    '16': ['computation'],
   };
   const buttons = [...document.querySelectorAll('[data-filter]')];
   const items = [...document.querySelectorAll('.work-item')];
@@ -49,6 +50,7 @@
     'list-project/coding-spotify.html',
     'list-project/11.html', 'list-project/12.html',
     'list-project/13.html', 'list-project/14.html', 'list-project/15.html',
+    'list-project/16.html',
   ];
   const order = new Map(priority.map((href, index) => [href, index]));
   items.sort((a, b) => {
