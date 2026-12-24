@@ -1,0 +1,9 @@
+/* Use the shared project layout and typography; only the media grid is specific. */
+.pattern-study-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:18px 12px; align-items:start; }
+.pattern-study-grid figure { min-width:0; }
+.project-media .pattern-study-grid img { width:100%; height:clamp(80px,10vw,150px); object-fit:contain; }
+.pattern-study-grid figcaption { font-size:10px; line-height:1.35; margin-top:6px; }
+@media(max-width:600px) { .pattern-study-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px 10px; } }
+.bottle-grid.project-media { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 18px; align-items:start; align-content:start; }
+.bottle-grid .wide { grid-column:1/-1; }
+@media(max-width:560px) { .bottle-grid.project-media { grid-template-columns:1fr; } }

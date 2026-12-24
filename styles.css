@@ -1,4 +1,6 @@
-/* pega tu styles.css completo */body {
+@import url('https://api.fontshare.com/v2/css?f[]=diatype@400&display=swap');
+
+body {
   margin: 0;
   padding: 0;
   font-family: 'Segoe UI', 'Arial', sans-serif;
@@ -13,9 +15,7 @@
 .home-page {
   position: relative;
   overflow: hidden;
-  background:
-    radial-gradient(circle at 50% 46%, rgba(241, 245, 240, 0.9), rgba(255, 255, 255, 0) 42%),
-    #fbfbfa;
+  background: #fff;
 }
 
 .home-page .top-bar,
@@ -36,6 +36,20 @@
 
 .home-main {
   isolation: isolate;
+  position:relative;
+  min-height:calc(100vh - 55px);
+  min-height:calc(100dvh - 55px);
+}
+.home-page .top-bar { justify-content:flex-end; }
+.home-entry {
+  width:100%;
+  min-height:inherit;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:inherit;
+  text-decoration:none;
 }
 
 .home-title {
@@ -101,18 +115,35 @@
   font-size: 13px;
 }
 
-/* Solo el DS en Space Grotesk Medium */
-.brand strong {
-  font-family: 'Space Grotesk', 'Arial', sans-serif;
-  font-weight: 500;
-  font-size: 13px;
+/* Keep the name and navigation in the same type style. */
+.top-bar .brand,
+.top-bar .brand strong {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 400;
+  letter-spacing: inherit;
 }
 
 .top-bar a {
   font-family: 'Diatype', 'Arial', sans-serif;
   font-size: 13px;
+  font-weight: 400;
   color: #6b7072;
   letter-spacing: 1px;
+}
+
+/* Shared header identity, matching Information on every page. */
+.top-bar { padding:7.5px !important; box-sizing:content-box; }
+.top-bar .brand,
+.top-bar .brand-link,
+.top-bar .brand strong {
+  font-family:'Diatype','Arial',sans-serif !important;
+  font-size:13px !important;
+  font-weight:400 !important;
+  letter-spacing:1px !important;
+  line-height:normal;
+  color:#6b7072;
+  text-decoration:none;
 }
 
 .right a {

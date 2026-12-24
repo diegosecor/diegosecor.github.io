@@ -5,7 +5,7 @@
   <!-- * 1. META TAGS & DOCUMENT CONFIGURATION -->
   <!-- * ========================================================================== -->
   <meta charset="utf-8">
-  <title>Project 01 — diegoSecor</title>
+  <title>Shade Structures System For Public Space — Diego Serna</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="../Images/favicon.ico">
 
@@ -80,7 +80,7 @@ main { position: relative; width: 100vw; max-width: 100vw; min-width: 0; height:
 main, .project-description, .project-info, .project-meta, h1 { max-width: 100vw; min-width: 0; box-sizing: border-box; word-break: break-word; overflow-wrap: break-word; overflow-x: hidden;}
 }
   </style>
-<script src="../assets/project-media-zoom.js" defer></script></head>
+<script src="../assets/project-media-zoom.js" defer></script><link rel="stylesheet" href="../assets/project-layout.css"></head>
 <body>
   <!-- * ========================================================================== -->
   <!-- * 4. HEADER & TOP NAVIGATION -->
@@ -88,7 +88,7 @@ main, .project-description, .project-info, .project-meta, h1 { max-width: 100vw;
   <header class="top-bar">
     <div class="left">
       <a href="../index.html" class="brand-link" aria-label="Go to home">
-        <span class="brand"><strong>DS</strong></span>
+        <span class="brand">Diego Serna</span>
       </a>
     </div>
     <nav class="right">
@@ -128,7 +128,6 @@ main, .project-description, .project-info, .project-meta, h1 { max-width: 100vw;
   <!-- * ========================================================================== -->
   <main>
     <!-- 1. Número y título -->
-    <div class="project-number">[010]</div>
     <h1>SHADE STRUCTURES SYSTEM FOR PUBLIC SPACE</h1>
     <!-- 2. Subtítulo -->
     <div class="project-meta">Final Project of Career</div>
@@ -144,9 +143,9 @@ main, .project-description, .project-info, .project-meta, h1 { max-width: 100vw;
       <p>Approaching the project, we considered it an opportunity to engage in parametric design for the first time, exploring a methodology that shifts the architectural focus from static forms to systems defined by relationships and variables, and moving deliberately from theory into practice. The first step was an exploratory phase in Grasshopper, testing data structures, component behavior, and how environmental inputs could drive geometry. From that foundation, I developed a modular shade structure system for public space, derived from a site responsive grid and using digital tools not just to draft but to generate spatial logic and geometry. The system adapts to site conditions such as program, orientation, and climate, so it can scale and morph across different contexts. Roles on the project were intentionally shared and rotating, and both team members engaged in every stage: research, scripting, iteration, and prototyping, so we could learn the full workflow end to end.</p>
       <!-- Imagenes 291-293 entre parrafos -->
       <div class="small-images-row" style="margin: 1.5rem 0;">
-        <img src="../Images/shade-structures/01-11.webp" alt="Asset 291">
-        <img src="../Images/shade-structures/01-12.webp" alt="Asset 292">
-        <img src="../Images/shade-structures/01-13.webp" alt="Asset 293">
+        <img src="../Images/shade-structures/01-11.webp" alt="Asset 291" decoding="async" width="724" height="358">
+        <img src="../Images/shade-structures/01-12.webp" alt="Asset 292" loading="lazy" decoding="async" width="677" height="341">
+        <img src="../Images/shade-structures/01-13.webp" alt="Asset 293" loading="lazy" decoding="async" width="797" height="349">
       </div>
       <p>After defining the system, we advanced from beams, columns, and joints to the enclosure module through intensive geometric exploration and zoning. We developed a folded panel concept: a base surface receives a subdivision pattern, two perpendicular cuts, and a simultaneous fold along four axes. Because folds need travel ranges at planes, vertices, and edges, we designed mobile or alternate connections; the panel is then sectioned to free movement and standardize the support substructure. Variations were first modeled in Rhino to preview constructability, but we migrated the panel to an independent Grasshopper algorithm to minimize elements, edit variations in real time, test solar-exposure responses, and produce a clear visual gradient across zones.</p>
       <p>In the final stage we consolidated the workflow into a fully adaptable system. To deploy it on any site, the designer defines three inputs: the overall boundary, the working surface with its topography, and the open and closed zones. With those inputs set, the rule set generates the architectural solution automatically: structural grid, column positions, beam paths, joint locations, and a folded-panel layout with the appropriate variation per zone. In parallel, the script produces a bill of quantities with counts of joints and columns, panel tallies by type, and dimensioned outputs for each member. Checks for maximum spans, slope constraints, and fold limits are built in, and the model exports directly to drawings or fabrication files with minimal rework. The pipeline runs iteratively; any input change updates structure, panels, and quantities in real time.</p>
@@ -158,20 +157,20 @@ main, .project-description, .project-info, .project-meta, h1 { max-width: 100vw;
   <!-- * 7. IMAGES SIDEBAR (RIGHT PANEL) -->
   <!-- * ========================================================================== -->
   <div class="images-sidebar">
-    <img src="../Images/shade-structures/01-01.gif" alt="Animation sequence" class="medium">
-    <img src="../Images/shade-structures/01-02.webp" alt="Map" class="full" style="margin-top: 3rem;">
-    <div class="model-row">
-  <img src="../Images/shade-structures/01-03.webp" alt="3D Model" class="half">
-      <img src="../Images/shade-structures/01-04.webp" alt="3D Model view" class="half">
-    </div>
-    <img src="../Images/shade-structures/01-05.webp" alt="Exploration" class="medium">
-    <img src="../Images/shade-structures/01-06.webp" alt="Asset 290" class="medium">
-    <div class="triple-row">
-      <img src="../Images/shade-structures/01-07.gif" alt="Animation B sequence" class="third">
-      <img src="../Images/shade-structures/01-08.webp" alt="Asset 349" class="third">
-      <img src="../Images/shade-structures/01-09.webp" alt="Asset 294" class="third">
-    </div>
-    <img src="../Images/shade-structures/01-10.webp" alt="Asset 347" class="full">
+<div class="media-row">
+<img src="../Images/shade-structures/web/01-01.webp" alt="Animation sequence" style="--r:0.918" loading="lazy" decoding="async" width="663" height="722">
+<img src="../Images/shade-structures/01-05.webp" alt="Exploration" style="--r:0.714" loading="lazy" decoding="async" width="1976" height="2767">
+</div>
+<img src="../Images/shade-structures/01-02.webp" alt="Map" style="--r:1.810" loading="lazy" decoding="async" width="2172" height="1200">
+<div class="media-row">
+<img src="../Images/shade-structures/01-03.webp" alt="3D Model" style="--r:0.743" loading="lazy" decoding="async" width="1070" height="1441">
+<img src="../Images/shade-structures/01-04.webp" alt="3D Model view" style="--r:0.743" loading="lazy" decoding="async" width="1071" height="1441">
+</div>
+<div class="media-row">
+<img src="../Images/shade-structures/01-08.webp" alt="Asset 349" style="--r:0.358;--b:11.5px" loading="lazy" decoding="async" width="878" height="2455">
+<div class="media-stack" style="--r:0.449"><img src="../Images/shade-structures/01-06.webp" alt="Asset 290" style="--r:1.392" loading="lazy" decoding="async" width="756" height="543"><img src="../Images/shade-structures/web/01-07.webp" alt="Animation B sequence" style="--r:1.000" loading="lazy" decoding="async" width="446" height="446"><img src="../Images/shade-structures/01-09.webp" alt="Asset 294" style="--r:1.966" loading="lazy" decoding="async" width="869" height="442"></div>
+</div>
+<img src="../Images/shade-structures/web/01-10.webp" alt="Asset 347" style="--r:1.825" loading="lazy" decoding="async" width="2000" height="1096">
   </div>
 
   <!-- * ========================================================================== -->

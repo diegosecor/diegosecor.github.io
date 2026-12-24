@@ -1,188 +1,33 @@
-<!doctype html>
-<html lang="es">
-<head>
-  <!-- * ========================================================================== -->
-  <!-- * 1. META TAGS & DOCUMENT CONFIGURATION -->
-  <!-- * ========================================================================== -->
-  <meta charset="utf-8">
-  <title>Project 06 — diegoSecor</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="../Images/favicon.ico">
-
-  <!-- * ========================================================================== -->
-  <!-- * 2. EXTERNAL FONTS & GLOBAL STYLESHEETS -->
-  <!-- * ========================================================================== -->
-  <!-- Fuentes -->
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <link href="https://api.fontshare.com/v2/css?f[]=diatype@400&display=swap" rel="stylesheet">
-
-  <!-- Estilos globales -->
-  <link rel="stylesheet" href="../styles.css">
-
-  <!-- * ========================================================================== -->
-  <!-- * 3. CUSTOM INLINE STYLES -->
-  <!-- * ========================================================================== -->
-  <style>
-    html, body { overflow-x: hidden;}
-*, *::before, *::after { box-sizing: border-box;}
-.brand-link, .brand-link * { text-decoration: none; color: inherit;}
-.top-bar .right a[href="../work.html"] { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px;}
-body { display: grid; grid-template-columns: 560px 1fr; grid-template-rows: auto 1fr; min-height: 100vh;}
-header { grid-column: 1 / -1; position: fixed; top: 0; left: 0; right: 0; background: white; z-index: 1000;}
-main { max-width: 560px; margin: 0; padding: 55px 0.75rem 4rem 6px; text-align: left; display: block; flex: none; grid-column: 1; position: fixed; top: 0; left: 0; width: 560px; height: 100vh; overflow-y: auto;}
-.images-sidebar { grid-column: 2; padding: 55px 60px 4rem 60px; display: flex; flex-direction: column; gap: 3rem; align-items: stretch;}
-.images-sidebar img { width: 100%; height: auto; display: block;}
-.images-sidebar img.full { width: 100%;}
-.images-sidebar img.medium { width: 60%; align-self: center;}
-.images-sidebar img.xsmall { width: 30%; align-self: center;}
-@media (max-width: 900px) { body { grid-template-columns: 1fr; display: block;}
-main { position: relative; width: 100%; max-width: 100%; height: auto; padding: 55px 0.75rem 2rem 0.75rem;}
-.images-sidebar { grid-column: 1; padding: 2rem 0.75rem 4rem 0.75rem; gap: 2rem;}
-.images-sidebar img.medium, .images-sidebar img.xsmall { width: 100%; align-self: stretch;}
-.image-row { grid-template-columns: 1fr !important; gap: 2rem !important;}
-}
-/* Lightbox styles */ .images-sidebar img { cursor: pointer; transition: opacity 0.2s;}
-.images-sidebar img:hover { opacity: 0.9;}
-.lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(240, 240, 240, 0.95); z-index: 9999; align-items: center; justify-content: center; cursor: pointer;}
-.lightbox.active { display: flex;}
-.lightbox img { max-width: 90%; max-height: 90%; object-fit: contain; cursor: default;}
-.project-number { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; color: #6b7072; margin: 0 0 0.25rem 0;}
-h1 { font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 700; margin: 0 0 0.7rem 0; text-align: left;}
-.project-meta { font-size: 12px; color: #6b7072; margin-bottom: 0.7rem;}
-.project-info { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; line-height: 1.4; margin-bottom: 0.7rem;}
-.project-info p { margin: 0.15rem 0;}
-.project-description { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; line-height: 1.4; color: inherit; text-align: justify; margin-bottom: 2rem;}
-.project-description p { margin: 0.25rem 0 0.4rem 0;}
-.list-text { position: absolute; top: 27px; right: 7.5px; font-family: 'Diatype', 'Arial', sans-serif; font-size: 13px; font-weight: 700; color: #008000; letter-spacing: 1px; cursor: pointer; user-select: none;}
-.project-menu { position: fixed; top: 55px; right: 0; width: calc(100vw / 6 - 27.5px); height: calc(100vh - 55px); background: white; border-left: none; padding: 15px; box-shadow: none; display: none; z-index: 900; overflow-y: auto;}
-.project-menu.active { display: block;}
-.project-menu ul { list-style: none; margin: 0; padding: 0; font-size: 12px; line-height: 1.8; color: #6b7072;}
-.project-menu li { text-align: left; cursor: pointer; transition: color 0.2s; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: baseline;}
-.project-menu li:hover { color: #333;}
-.project-menu .year { font-style: italic; color: #a0a0a0; margin-left: auto; padding-left: 8px; flex-shrink: 0;}
-.image-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 0;}
-.image-row img { width: 100%;}
-@media (max-width: 640px) { .menu-overlay { display:none; position:fixed; left:0; right:0; top:55px; bottom:0; background:rgba(0,0,0,0.45); z-index:900;}
-.menu-overlay.active { display:block;}
-.project-menu { position: fixed; left:0; right:0; top:55px; bottom:0; width:100%; max-height:calc(100vh - 55px); overflow-y:auto; box-sizing:border-box; padding:16px 18px 20px 18px; z-index:901; background:#fff;}
-.list-text { right:7.5px;}
-}
-  </style>
-<script src="../assets/project-media-zoom.js" defer></script></head>
-<body>
-  <!-- * ========================================================================== -->
-  <!-- * 4. HEADER & TOP NAVIGATION -->
-  <!-- * ========================================================================== -->
-  <header class="top-bar">
-    <div class="left">
-      <a href="../index.html" class="brand-link" aria-label="Go to home">
-        <span class="brand"><strong>DS</strong></span>
-      </a>
-    </div>
-    <nav class="right">
-      <a href="../info.html">Information</a>
-      <a href="../work.html">Work</a>
-      <span class="list-text" id="list-toggle"><span id="arrow">↓</span><span style="text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px;">List</span></span>
-    </nav>
-  </header>
-
-  <!-- * ========================================================================== -->
-  <!-- * 5. PROJECT NAVIGATION MENU (SLIDE-OUT) -->
-  <!-- * ========================================================================== -->
-  <!-- Menú desplegable de proyectos -->
-  <div class="project-menu" id="project-menu">
-    <ul>
-      <li><a href="shade-structures.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[01] Shade Structures System For Public Space <span class="year">2022</span></a></li>
-      <li><a href="ai-personal-research.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[02] AI Personal Research <span class="year">2025</span></a></li>
-      <li><a href="urban-analysis.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[03] Urban Analysis <span class="year">2026</span></a></li>
-      <li><a href="tusa-bamboo-roof.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[04] Tusa Bamboo Roof <span class="year">2024</span></a></li>
-      <li><a href="rec-residence.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[05] REC Residence <span class="year">2024</span></a></li>
-      <li><a href="re-existence.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[06] Re-existence and digital virtual re-habitation <span class="year">2022</span></a></li>
-      <li><a href="roof-uv.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[07] Roof / UV <span class="year">2023</span></a></li>
-      <li><a href="tfstairs.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[08] Tfstairs <span class="year">2026</span></a></li>
-      <li><a href="surface-restaurant.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[09] Surface Restaurant <span class="year">2023</span></a></li>
-      <li><a href="tt-house.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[10] TT House <span class="year">2021</span></a></li>
-      <li><a href="parametric-ramp.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[11] Parametric ramp <span class="year">2021</span></a></li>
-      <li><a href="d-house.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[12] D House <span class="year">2021</span></a></li>
-      <li><a href="tree-of-liberty.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[13] Tree of Liberty <span class="year">2020</span></a></li>
-      <li><a href="desk.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[14] Desk <span class="year">2020</span></a></li>
-      <li><a href="ensamble.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[15] Ensamble <span class="year">2019</span></a></li>
-      <li><a href="parametric-nest.html" style="text-decoration: none; color: inherit; display: flex; justify-content: space-between; align-items: baseline; width: 100%;">[16] Parametric Nest <span class="year">2023</span></a></li>
-    </ul>
-  </div>
-
-  <!-- * ========================================================================== -->
-  <!-- * 6. MAIN CONTENT PANEL (LEFT SIDEBAR - TEXT & PROJECT INFORMATION) -->
-  <!-- * ========================================================================== -->
-  <main>
-    <div class="project-number">[060]</div>
-    <h1>RE-EXISTENCE AND DIGITAL VIRTUAL RE-HABITATION</h1>
-    <div class="project-meta">Research Assistant — Universidad del Valle</div>
-
-    <div class="project-info">
-      <p><strong>Year//</strong> 2022</p>
-      <p><strong>Type//</strong> Academic Project</p>
-    </div>
-
-    <div class="project-description">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Re-existence — Diego Serna</title><link rel="icon" href="../Images/favicon.ico"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../assets/scripting-project.css"><style>.project-media>.research-map{width:60%;margin-inline:auto}@media(max-width:600px){.project-media>.research-map{width:100%}}</style><script src="../assets/project-media-zoom.js" defer></script><link rel="stylesheet" href="../assets/project-layout.css"></head><body><header class="top-bar"><a class="brand" href="../index.html">Diego Serna</a><nav class="right"><a href="../info.html">Information</a><a href="../work.html">Work</a></nav></header><main class="project-layout"><article class="project-text"><h1>Re-existence and Digital Virtual Re-habitation</h1><div class="robotics-project-info"><p><strong>Year//</strong> 2022</p><p><strong>Role//</strong> Research Assistant</p><p><strong>Institution//</strong> Universidad del Valle</p><p><strong>Type//</strong> Architectural heritage research</p></div><p class="robotics-description-label">PROJECT DESCRIPTION</p><div class="robotics-description">
       <p>As a research assistant, I participated in a project focused on the digital preservation of Cali's modern residential heritage from the 1950s. These single-family homes, designed by prominent architectural firms, have either been demolished or drastically modified, losing their original physical, spatial, and aesthetic qualities. Through digital virtuality, we propose the re-existence and re-habitation of these houses, allowing a new appreciation of their original characteristics and technical solutions in relation to use, landscape, and climate.</p>
       <p>My role centered on 3D modeling based on archival photographs, old images, and documentary sources. This virtual reconstruction work aims to democratize access to Cali's modern heritage and enable alternative forms of experience and spatial analysis that transcend traditional historical assessments based solely on graphic images and text.</p>
       <p>For more information about the official project, visit: <a href="https://www.reexistenciavirtual-arq-univalle.com/" target="_blank" style="color: #008000; text-decoration: underline;">www.reexistenciavirtual-arq-univalle.com</a></p>
-    </div>
-  </main>
+    <p>Reading perspective lines, counting brick courses and comparing repeated elements helped estimate relative scale and dimensions for the digital model. The annotated archive image introduces this process; its overlay is an explanatory diagram, not a measured survey.</p><p><a href="https://www.reexistenciavirtual-arq-univalle.com/jaime-err%C3%A1zuriz" target="_blank" rel="noopener">Jaime Errázuriz residence · project archive ↗</a></p></div></article><section class="project-media" aria-label="Archive analysis and virtual reconstruction"><figure><img src="../Images/re-existence/web/perspective-study.svg?v=6" alt="Historical house photograph with explanatory perspective lines and brick module analysis" decoding="async"><figcaption>Reading the archive · perspective, repeated modules and relative scale. Explanatory overlay; dimensions require verification. Photograph: Otto Moll, via the project archive.</figcaption></figure>
+<figure><img src="../Images/re-existence/06-12.webp" alt="Aerial view of the reconstructed house" loading="lazy" decoding="async" width="1185" height="666"><figcaption>Reconstructed volume · patios, garden and urban context</figcaption></figure>
+<figure><img src="../Images/re-existence/06-08.webp" alt="Digital reconstruction of the street frontage" loading="lazy" decoding="async" width="1185" height="666"><figcaption>Separate reconstruction study · street frontage; not a matched view of the archive photograph</figcaption></figure>
+<div class="media-row">
+<figure style="--r:1.421"><img src="../Images/re-existence/06-09.webp" alt="Reconstructed floor plan" loading="lazy" decoding="async" width="969" height="682"><figcaption>Spatial reconstruction · ground-floor plan</figcaption></figure>
+<figure style="--r:1.779"><img src="../Images/re-existence/06-06.webp" alt="Reconstructed elevations" loading="lazy" decoding="async" width="1185" height="666"><figcaption>Proportions and context · elevations</figcaption></figure>
+</div>
 
-  <!-- Columna de imágenes -->
-  <!-- * ========================================================================== -->
-  <!-- * 7. IMAGES SIDEBAR (RIGHT PANEL) -->
-  <!-- * ========================================================================== -->
-  <div class="images-sidebar">
-    <img src="../Images/re-existence/AA6.webp" alt="Re-existence Project" class="medium" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-02.webp" alt="Project Image" class="medium" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-03.webp" alt="Project Image" class="full" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-04.webp" alt="Project Image" class="medium" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-05.webp" alt="Project Image" class="full" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-06.webp" alt="Project Image" class="medium" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-07.webp" alt="Project Image" class="full" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-08.webp" alt="Project Image" class="full" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-09.webp" alt="Project Image" class="medium" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-10.webp" alt="Project Image" class="full" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-11.webp" alt="Project Image" class="full" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-12.webp" alt="Project Image" class="full" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-13.webp" alt="Project Image" class="full" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-14.webp" alt="Project Image" class="medium" onclick="openLightbox(this.src)">
-    <img src="../Images/re-existence/06-15.webp" alt="Project Image" class="medium" onclick="openLightbox(this.src)">
-  </div>
-
-  <!-- * ========================================================================== -->
-  <!-- * 8. LIGHTBOX MODAL CONTAINER -->
-  <!-- * ========================================================================== -->
-  <!-- Lightbox -->
-  <div class="lightbox" id="lightbox">
-    <img id="lightbox-img" src="" alt="">
-  </div>
-
-  <!-- * ========================================================================== -->
-  <!-- * 9. JAVASCRIPT LOGIC -->
-  <!-- * ========================================================================== -->
-  <script>
-    // Lightbox functionality
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
-    const images = document.querySelectorAll('.images-sidebar img');
-
-    images.forEach(img => {
-      img.addEventListener('click', function() {
-        lightboxImg.src = this.src;
-        lightbox.classList.add('active');
-      });
-    });
-
-    lightbox.addEventListener('click', function() {
-      lightbox.classList.remove('active');
-    });
-
-    
-  </script>
-  <script src="../assets/menu-sync.js"></script>
-</body>
-</html>
+<div class="media-row">
+<figure style="--r:1.779"><img src="../Images/re-existence/06-03.webp" alt="Reconstructed living room" loading="lazy" decoding="async" width="1185" height="666"><figcaption>Living room · material and spatial continuity</figcaption></figure>
+<figure style="--r:1.779"><img src="../Images/re-existence/06-07.webp" alt="Reconstructed dining room and garden" loading="lazy" decoding="async" width="1185" height="666"><figcaption>Dining room · relationship with the garden</figcaption></figure>
+</div>
+<div class="media-row">
+<figure style="--r:1.779"><img src="../Images/re-existence/06-05.webp" alt="Reconstructed kitchen" loading="lazy" decoding="async" width="1185" height="666"><figcaption>Kitchen · finishes and openings</figcaption></figure>
+<figure style="--r:1.779"><img src="../Images/re-existence/06-10.webp" alt="Reconstructed garden elevation" loading="lazy" decoding="async" width="1185" height="666"><figcaption>Garden · upper volume and covered terrace</figcaption></figure>
+</div>
+<div class="media-row">
+<figure style="--r:1.435"><img src="../Images/re-existence/web/pool-corridor-archive.webp" alt="Historical photograph of the pool courtyard corridor with grouped columns" loading="lazy" decoding="async" width="495" height="345"><figcaption>Pool courtyard · archival photograph of the corridor</figcaption></figure>
+<figure style="--r:1.802"><img src="../Images/re-existence/web/pool-corridor-reconstruction.webp" alt="Virtual reconstruction of the same pool courtyard corridor" loading="lazy" decoding="async" width="1546" height="858"><figcaption>Pool courtyard · reconstructed corridor and changes in level</figcaption></figure>
+</div><figure><img src="../Images/re-existence/06-04.webp" alt="Timeline of modern houses in Cali" loading="lazy" decoding="async" width="980" height="420"><figcaption>Research context · modern residential architecture in Cali</figcaption></figure>
+<div class="media-row">
+<figure style="--r:1.447"><img src="../Images/re-existence/06-13.webp" alt="Archival courtyard photograph from the wider study" loading="lazy" decoding="async" width="787" height="544"><figcaption>Related case study · archival courtyard</figcaption></figure>
+<figure style="--r:1.779"><img src="../Images/re-existence/06-11.webp" alt="Virtual reconstruction of a courtyard and swimming pool" loading="lazy" decoding="async" width="1185" height="666"><figcaption>Related case study · virtual reconstruction</figcaption></figure>
+</div>
+<div class="media-row">
+<figure style="--r:1.779"><img src="../Images/re-existence/06-14.webp" alt="Related residence floor plan" loading="lazy" decoding="async" width="1185" height="666"><figcaption>Comparative documentation · floor plan</figcaption></figure>
+<figure style="--r:1.504"><img src="../Images/re-existence/06-15.webp" alt="Related residence plan and pool" loading="lazy" decoding="async" width="1026" height="682"><figcaption>Comparative documentation · garden and pool</figcaption></figure>
+</div>
+<figure class="research-map"><img src="../Images/re-existence/06-02.webp" alt="Map of the study sites in Cali" loading="lazy" decoding="async" width="980" height="1121"><figcaption>Urban context · study locations in Cali</figcaption></figure></section></main></body></html>

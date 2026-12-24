@@ -1,0 +1,44 @@
+/* Shared project page structure. Loaded last on every project page.
+   Text column + media column, one margin, one gap.
+   .media-row: images share one height and fill the column without cropping;
+   each item carries its width/height ratio in --r. */
+:root { --media-gap:16px; --media-space:40px; }
+
+.project-media,
+.coding-media,
+.images-sidebar { gap:var(--media-space) !important; }
+.coding-media-grid,
+.itar-media-grid { gap:var(--media-space) var(--media-gap) !important; }
+
+.media-row { display:flex; gap:var(--media-gap); align-items:flex-start; width:100%; }
+.media-row > * { flex:var(--r,1) 1 var(--b,0px); min-width:0; margin:0; }
+.media-stack { display:flex; flex-direction:column; gap:var(--media-gap); }
+.media-row img,
+.media-stack img { display:block; width:100% !important; height:auto; margin:0; }
+.media-block { display:flex; flex-direction:column; gap:var(--media-gap); }
+.media-block figcaption,
+.media-block > p,
+.media-note { margin:0; font-size:11px; line-height:1.5; color:#83878a; }
+.media-label { margin:0; font-size:12px; line-height:1.4; color:#6b7072; }
+
+/* Architecture pages (fixed text column) use the same frame as the rest. */
+@media (min-width:901px) {
+  body:has(> .images-sidebar) { grid-template-columns:calc((100% - 32px) * .36 + 8px) minmax(0,1fr); }
+  body:has(> .images-sidebar) > main { width:calc((100% - 32px) * .36 + 8px); max-width:none; padding:75px 20px 64px 8px; }
+  .images-sidebar { min-width:0; padding:75px 24px 80px 48px; }
+  .images-sidebar + .images-sidebar { padding-top:0; }
+}
+@media (max-width:900px) {
+  .images-sidebar { padding:20px 12px 48px; }
+}
+@media (max-width:600px) {
+  :root { --media-space:28px; }
+  .media-row:not(.media-row--keep) { flex-direction:column; gap:var(--media-gap); }
+  .media-row:not(.media-row--keep) > * { flex:none; width:100%; }
+  .media-row--keep { flex-wrap:wrap; }
+  .media-row--keep > * { flex:0 0 calc((100% - 2 * var(--media-gap)) / 3); }
+}
+
+/* styles.css centres every <main>; project columns always start at the top. */
+.project-layout,
+.coding-layout { align-items:start; align-content:start; }
